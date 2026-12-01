@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banner.png" alt="yptoHub G
-
+<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banner.png" alt="yptoHub 
 # CryptoHub Ghana
 
 **Live crypto prices, on-chain activity logging, and wallet connect, built for Ghana.**
