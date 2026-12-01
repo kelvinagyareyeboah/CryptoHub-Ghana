@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banner.png" alt="yptoHub Ghana" widt
+<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banner.png" alt="yptoHub Ghana" wi
 
 # CryptoHub Ghana
 
