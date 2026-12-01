@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banner.
+<img src="https://raw.githubusercontent.com/KelvCodes/CryptoHubGhana/main/docs/banne.
 # CryptoHub Ghana
 
 **Live crypto prices, on-chain activity logging, and wallet connect, built for Ghana.**
