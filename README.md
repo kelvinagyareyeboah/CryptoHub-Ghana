@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.
+<img src="https://raw
 # CryptoHub Ghana
 
 **Live crypto prices, on-chain activity logging, and wallet connect, built for Ghana.**
